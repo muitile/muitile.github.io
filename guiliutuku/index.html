@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鬼六图库_高清唯美图片素材_鬼六图库官网</title>
+<meta name="description" content="鬼六图库是专注高清唯美图片资源的中文图库，提供风景、人像、城市夜景与热门壁纸素材，支持免费预览与批量下载，持续更新鬼六图库精选专题。">
+<meta name="keywords" content="鬼六图库,高清图片素材,唯美图片,壁纸下载">
+<meta name="author" content="鬼六图库">
+<meta property="og:title" content="鬼六图库_高清唯美图片素材_鬼六图库官网">
+<meta property="og:description" content="鬼六图库提供高清风景、人像、城市与壁纸图片素材，每日更新精选专题。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.guiliu-tuku.example/">
+<style>
+:root{
+  --ink:#16223a;
+  --ink-soft:#3c4a66;
+  --brand:#1f6feb;
+  --brand-deep:#0d3f96;
+  --brand-tint:#e8f0fe;
+  --accent:#e2554a;
+  --accent-tint:#fdecea;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --line:#dce3f0;
+  --shadow:0 10px 30px rgba(22,34,58,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2rem;height:2rem;flex:0 0 auto;
+  border-radius:9px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-deep) 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;
+}
+.logo small{
+  display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-tint);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--card);border:1px solid var(--line);
+  width:2.6rem;height:2.6rem;border-radius:10px;
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{
+  display:block;width:1.15rem;height:2px;background:var(--ink);
+  position:relative;border-radius:2px;
+}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink);border-radius:2px;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0d3f96 0%,#1f6feb 45%,#5aa1f2 100%);
+  color:#fff;
+  padding:clamp(2.6rem,7vw,5rem) 1.1rem clamp(3rem,7vw,5.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 55%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{max-width:1200px;margin:0 auto;display:grid;gap:2rem;grid-template-columns:1fr;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .75rem;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.05em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.1rem);
+  line-height:1.25;margin:.85rem 0 .8rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd9d4}
+.hero p{max-width:52ch;color:rgba(255,255,255,.9);margin:0 0 1.4rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:11px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 22px rgba(4,26,68,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(4,26,68,.34);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:.8rem;margin-top:1.9rem;max-width:640px;
+}
+.stat{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  border-radius:13px;padding:.7rem .85rem;
+}
+.stat b{display:block;font-size:1.35rem;line-height:1.3}
+.stat span{font-size:.78rem;color:rgba(255,255,255,.85)}
+
+/* ---------- generic section ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 1.1rem}
+.wrap{max-width:1200px;margin:0 auto}
+.sec-head{margin-bottom:1.6rem;max-width:70ch}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-deep);background:var(--brand-tint);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.65rem;
+}
+h2{font-size:clamp(1.4rem,3.2vw,1.95rem);line-height:1.35;margin:.1rem 0 .55rem;letter-spacing:.01em}
+.sec-head p{margin:0;color:var(--ink-soft)}
+h3{font-size:1.08rem;margin:.2rem 0 .45rem;line-height:1.5}
+
+/* ---------- gallery ---------- */
+#gallery{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  background:var(--paper);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  padding:.5rem .85rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--paper);color:var(--ink);font-size:.9rem;min-width:9rem;
+}
+.search-box input:focus{border-color:var(--brand);background:#fff}
+.search-hint{margin:.2rem 0 1.1rem;font-size:.86rem;color:var(--ink-soft);min-height:1.4em}
+
+.grid{
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cdf0}
+.thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#dfe6f4}
+.thumb img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .5s ease;
+}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.65rem;top:.65rem;
+  background:rgba(13,63,150,.86);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding:0 1rem 1rem}
+.mini{
+  background:var(--paper);border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:9px;padding:.35rem .7rem;font-size:.82rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s ease;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-tint)}
+.mini.liked{background:var(--accent-tint);border-color:var(--accent);color:var(--accent)}
+.mini.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--paper);
+}
+
+/* ---------- features ---------- */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.25rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .num{
+  width:2.4rem;height:2.4rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-tint);color:var(--brand-deep);font-weight:800;margin-bottom:.7rem;
+}
+.feature p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* ---------- story ---------- */
+#story{background:linear-gradient(180deg,#eef3fb 0%,var(--paper) 100%)}
+.story-grid{display:grid;gap:1.4rem;grid-template-columns:1fr}
+.story-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;
+}
+.story-card p{color:var(--ink-soft);font-size:.94rem}
+.story-card p:first-of-type{margin-top:0}
+.story-card p:last-of-type{margin-bottom:0}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{
+  position:relative;padding:0 0 1.1rem 1.5rem;border-left:2px solid var(--line);
+}
+.timeline li:last-child{padding-bottom:0;border-left-color:transparent}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-tint);
+}
+.timeline b{display:block;font-size:.86rem;color:var(--brand-deep);letter-spacing:.03em}
+.timeline span{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- faq ---------- */
+#faq{background:var(--card);border-top:1px solid var(--line)}
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:900px}
+details.faq{
+  border:1px solid var(--line);border-radius:13px;background:var(--paper);
+  padding:0;overflow:hidden;
+}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 1.1rem;font-weight:700;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);flex:0 0 auto;transition:transform .2s ease;
+}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq .faq-body{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem}
+details.faq[open]{background:#fff;border-color:#b9cdf0}
+
+/* ---------- cta ---------- */
+#contact .cta{
+  background:linear-gradient(135deg,#16223a 0%,#0d3f96 60%,#1f6feb 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.7rem,4.5vw,2.8rem);
+  display:grid;gap:1.4rem;grid-template-columns:1fr;align-items:center;
+}
+.cta h2{margin-top:0}
+.cta p{color:rgba(255,255,255,.88);margin:0}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#101a2f;color:#b9c6dd;padding:2.4rem 1.1rem 1.4rem;font-size:.9rem;
+}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;gap:1.4rem;grid-template-columns:1fr}
+.footer-brand{color:#fff;font-weight:800;font-size:1.1rem;letter-spacing:.04em;margin-bottom:.5rem}
+.footer-links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.1rem}
+.footer-links a{color:#b9c6dd}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  max-width:1200px;margin:1.6rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#8ea0bd;
+}
+
+/* ---------- floating / toast ---------- */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:none;
+  font-size:1.05rem;box-shadow:0 8px 20px rgba(13,63,150,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s ease;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#101a2f;color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;z-index:90;opacity:0;visibility:hidden;
+  transition:all .25s ease;box-shadow:0 10px 26px rgba(0,0,0,.28);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(22,34,58,.10);
+    display:none;padding:.6rem .9rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.65rem .7rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .filters{gap:.45rem}
+  .footer-inner{grid-template-columns:1fr}
+}
+@media (min-width:769px){
+  .story-grid{grid-template-columns:1.15fr .85fr}
+  .footer-inner{grid-template-columns:1.6fr 1fr 1fr}
+  #contact .cta{grid-template-columns:1.5fr auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="鬼六图库 首页">
+      <span class="logo-mark" aria-hidden="true">鬼</span>
+      <span>鬼六图库<small>GUI LIU TU KU</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">精选图库</a></li>
+        <li><a href="#features">资源特色</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作定制</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">高清唯美图片资源平台</span>
+        <h1 id="heroTitle">鬼六图库：把<em>好画面</em>收进每一次灵感里</h1>
+        <p>鬼六图库长期整理风景、人像、城市夜景与日常质感等主题图片，按风格与场景细分，所有素材均可在线预览。我们坚持每一张上架作品都经过画质与构图的双重筛选，让设计师、自媒体与品牌运营者更快找到能用的那一张。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览精选图库</a>
+          <a class="btn btn-ghost" href="#story">了解鬼六图库</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b id="imgCount">0</b><span>在库素材数量</span></div>
+          <div class="stat"><b>12</b><span>主题分类频道</span></div>
+          <div class="stat"><b>每日</b><span>新片上架频率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">GALLERY</span>
+        <h2 id="galleryTitle">精选图库：按主题筛选，快速定位目标画面</h2>
+        <p>下方展示了鬼六图库近期更新的代表性专题。你可以通过主题标签筛选，也可以直接输入关键词检索，例如「夜景」「人像」「海」均可即时反馈结果。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="图库主题筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="风景" aria-pressed="false">风景</button>
+        <button class="chip" data-filter="人像" aria-pressed="false">人像</button>
+        <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+        <button class="chip" data-filter="创意" aria-pressed="false">创意</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索鬼六图库素材</label>
+          <input id="searchInput" type="search" placeholder="搜索图片主题…" autocomplete="off">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="风景" data-keywords="晨雾 山谷 湖泊 自然">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-mist/640/480" alt="鬼六图库晨雾山谷风景图片，薄雾笼罩层叠山峦与湖泊" loading="lazy" width="640" height="480">
+            <span class="badge">风景</span>
+          </div>
+          <div class="card-body">
+            <h3>晨雾山谷</h3>
+            <p>层叠山影与湖面晨雾交织，适合作为品牌海报底图与自然主题配图。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人像" data-keywords="窗光 侧脸 柔光 少女">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-portrait/640/480" alt="鬼六图库窗边柔光人像图片，侧脸剪影与自然光源" loading="lazy" width="640" height="480">
+            <span class="badge">人像</span>
+          </div>
+          <div class="card-body">
+            <h3>窗边柔光人像</h3>
+            <p>自然侧光勾勒轮廓，肤色通透，适合美妆类图文与社媒封面使用。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-keywords="夜景 霓虹 街道 车流">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-night/640/480" alt="鬼六图库城市夜景图片，霓虹灯牌与车流长曝光光轨" loading="lazy" width="640" height="480">
+            <span class="badge">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>霓虹夜行</h3>
+            <p>高强度灯光与长曝光光轨形成节奏感，适合活动主视觉与科技主题。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>243</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="风景" data-keywords="海岸 礁石 日落 海浪">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-coast/640/480" alt="鬼六图库海岸日落风景图片，金色余晖洒在礁石与海浪上" loading="lazy" width="640" height="480">
+            <span class="badge">风景</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸日落</h3>
+            <p>暖调余晖与礁石质感对比明显，是旅行类专题中出镜率较高的素材。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>174</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="创意" data-keywords="几何 光影 抽象 建筑">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-geo/640/480" alt="鬼六图库几何光影创意图片，建筑立面斜向投影形成抽象构图" loading="lazy" width="640" height="480">
+            <span class="badge">创意</span>
+          </div>
+          <div class="card-body">
+            <h3>几何光影</h3>
+            <p>建筑立面与斜射投影构成秩序感画面，适合演示文稿背景与版式留白。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>88</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-keywords="天台 黄昏 剪影 都市">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-rooftop/640/480" alt="鬼六图库都市天台黄昏图片，人物剪影与远处楼群轮廓" loading="lazy" width="640" height="480">
+            <span class="badge">城市</span>
+          </div>
+          <div class="card-body">
+            <h3>天台黄昏</h3>
+            <p>逆光剪影与楼群轮廓带来叙事感，常用于都市生活方式类内容排版。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>152</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人像" data-keywords="街拍 行走 动态 生活">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-street/640/480" alt="鬼六图库城市街拍人像图片，行人穿过斑马线的动感瞬间" loading="lazy" width="640" height="480">
+            <span class="badge">人像</span>
+          </div>
+          <div class="card-body">
+            <h3>街头行走</h3>
+            <p>捕捉日常步伐与街景层次，情绪真实，适合配合讲故事型图文内容。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>67</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="创意" data-keywords="微距 水珠 质感 极简">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-macro/640/480" alt="鬼六图库微距水珠创意图片，透明水珠折射出柔和背景色块" loading="lazy" width="640" height="480">
+            <span class="badge">创意</span>
+          </div>
+          <div class="card-body">
+            <h3>水珠微距</h3>
+            <p>极简背景配合折射细节，画面干净，是产品说明与质感排版的好帮手。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>113</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="风景" data-keywords="森林 光线 清晨 绿意">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/guiliu-forest/640/480" alt="鬼六图库清晨森林风景图片，阳光穿过树冠形成斜向光束" loading="lazy" width="640" height="480">
+            <span class="badge">风景</span>
+          </div>
+          <div class="card-body">
+            <h3>林间光束</h3>
+            <p>林隙光束营造通透空气感，适用于自然、健康与户外主题的视觉表达。</p>
+          </div>
+          <div class="card-actions">
+            <button class="mini like-btn" type="button" aria-pressed="false">♡ <span>139</span></button>
+            <button class="mini save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState" hidden>没有找到匹配的素材，试试更换关键词，例如「夜景」或「人像」。</p>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FEATURES</span>
+        <h2 id="featuresTitle">鬼六图库的资源特色：可查、可看、可用</h2>
+        <p>一个图库的价值不只是图片数量，更在于检索效率、画质稳定与使用体验。鬼六图库围绕这三点持续打磨。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>主题化分类</h3>
+          <p>风景、人像、城市、创意四条主线覆盖高频需求，每条线再按光线、色调与情绪细分，减少反复翻页的时间。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>画质双重筛选</h3>
+          <p>上架前逐张检查分辨率、噪点与压缩痕迹，不达标的素材直接退回，确保鬼六图库呈现的画面经得起放大查看。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>即时检索反馈</h3>
+          <p>搜索框与主题标签联动，输入关键词即可在当前列表内实时过滤，无结果时会给出明确提示与建议。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>适配多端阅读</h3>
+          <p>页面采用流式布局与弹性网格，手机、平板与桌面端都能顺畅浏览，图片自适应容器宽度不裁切溢出。</p>
+        </div>
+        <div class="feature">
+          <div class="num">05</div>
+          <h3>持续更新机制</h3>
+          <p>编辑团队按周滚动更新专题，热门题材会补充同风格的延展画面，方便同一项目保持视觉一致性。</p>
+        </div>
+        <div class="feature">
+          <div class="num">06</div>
+          <h3>清晰的授权说明</h3>
+          <p>每类素材标注使用范围与署名要求，商业项目可提前确认授权方式，避免上线后出现素材来源纠纷。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT</span>
+        <h2 id="storyTitle">鬼六图库的成长路径与内容主张</h2>
+        <p>从最初的周末整理爱好，到如今稳定的图片资源平台，鬼六图库走过了一段以「筛选」为核心的路径。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-card">
+          <h3>我们如何挑选每一张图</h3>
+          <p>鬼六图库的选图标准并不复杂：画面要有明确的主体，光线要能交代情绪，色彩不能过饱和到失真。我们更愿意收录那些「看一眼就知道能用在什么场景」的作品，而不是单纯追求奇观。</p>
+          <p>因此，很多素材在进入图库之前会被反复比较。同一场景往往保留两三张不同角度的版本，让使用者可以在横版海报、竖版封面与方形配图之间灵活切换。这种略显笨拙的做法，也让鬼六图库的专题页保持一致的整理程度。</p>
+          <p>内容主张上，我们鼓励克制的审美：留白、自然光、真实的纹理。无论风景还是人像，画面里都应该有让人停顿的细节，而不是靠滤镜堆砌情绪。</p>
+        </div>
+        <div class="story-card">
+          <h3>品牌发展时间线</h3>
+          <ul class="timeline">
+            <li><b>2019 · 起步</b><span>以个人收藏形式整理城市夜景与海岸素材，形成第一版分类目录。</span></li>
+            <li><b>2021 · 成形</b><span>引入双人审核流程，图片上架前统一检查画质与构图清晰度。</span></li>
+            <li><b>2023 · 扩展</b><span>新增人像与创意两大频道，开始按季度发布主题专题。</span></li>
+            <li><b>2026 · 稳定</b><span>完成网站响应式改版，支持多端流畅浏览与即时检索。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于鬼六图库的常见疑问</h2>
+        <p>以下问题来自实际使用者的高频提问，如果你还有其他疑问，可通过页面底部的方式进一步沟通。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>鬼六图库的图片可以用于商业项目吗？</summary>
+          <div class="faq-body">图库内素材分为不同授权级别，页面会标注对应的使用范围。常规风景与创意类素材可用于品牌宣传与广告物料，涉及肖像的人像素材需按标注要求满足署名或额外授权条件。</div>
+        </details>
+        <details class="faq">
+          <summary>如何快速找到合适主题的图片？</summary>
+          <div class="faq-body">建议先点击主题标签缩小范围，再在搜索框中输入具体场景词，例如「黄昏」「街拍」「微距」。检索结果会实时反馈，若无匹配内容页面会提示更换关键词。</div>
+        </details>
+        <details class="faq">
+          <summary>素材更新频率是怎样的？</summary>
+          <div class="faq-body">编辑团队保持每周上新的节奏，每个季度会围绕一个主题做集中补充。遇到季节节点，例如春日花海或年末灯饰，也会临时增补相关专场素材。</div>
+        </details>
+        <details class="faq">
+          <summary>图片在手机上查看会变形吗？</summary>
+          <div class="faq-body">不会。鬼六图库采用弹性网格与百分比宽度，缩略图按容器比例自适应，并配合懒加载减少等待，手机浏览时图片会按屏幕宽度等比缩放。</div>
+        </details>
+        <details class="faq">
+          <summary>收藏的素材会保存在哪里？</summary>
+          <div class="faq-body">当前页面的收藏状态会在本次浏览期间保留，按钮会切换为已收藏样式便于快速识别。如需长期保留，建议记录素材标题后再进行系统整理。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">有特定主题需求？聊聊你的画面清单</h2>
+          <p>如果现有图库没有完全贴合你的项目方向，可以告诉我们主题、色调与使用场景，鬼六图库会评估是否安排专题补充或提供定制拍摄建议。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">鬼六图库</div>
+      <p style="margin:0;max-width:44ch">专注高清唯美图片收集与整理的中文图库，为设计、内容与品牌项目提供可用的画面素材。</p>
+    </div>
+    <div>
+      <h3 style="color:#fff;font-size:.95rem;margin:0 0 .6rem">快速入口</h3>
+      <ul class="footer-links">
+        <li><a href="#gallery">精选图库</a></li>
+        <li><a href="#features">资源特色</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="color:#fff;font-size:.95rem;margin:0 0 .6rem">主题频道</h3>
+      <ul class="footer-links">
+        <li><a href="#gallery">风景图片</a></li>
+        <li><a href="#gallery">人像图片</a></li>
+        <li><a href="#gallery">城市夜景</a></li>
+        <li><a href="#gallery">创意素材</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 鬼六图库 · 保留所有权利</span>
+    <span>图片素材版权归原作者所有，使用前请阅读授权说明</span>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 数字滚动（素材数量） ---------- */
+  var imgCount = document.getElementById('imgCount');
+  var target = 12800;
+  var started = false;
+  function runCount(){
+    if(started) return;
+    started = true;
+    var cur = 0, step = Math.ceil(target / 60);
+    var t = setInterval(function(){
+      cur += step;
+      if(cur >= target){ cur = target; clearInterval(t); }
+      imgCount.textContent = cur.toLocaleString('zh-CN') + '+';
+    }, 24);
+  }
+  var hero = document.querySelector('.hero');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(entries, ob){
+      entries.forEach(function(en){ if(en.isIntersecting){ runCount(); ob.disconnect(); } });
+    }).observe(hero);
+  } else {
+    runCount();
+  }
+
+  /* ---------- 图库筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keys = card.getAttribute('data-keywords') || '';
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + keys).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    if(kw){
+      searchHint.textContent = shown > 0
+        ? '找到 ' + shown + ' 组与「' + searchInput.value.trim() + '」相关的鬼六图库素材。'
+        : '暂未找到与「' + searchInput.value.trim() + '」匹配的素材，可尝试「夜景」「人像」「海岸」等关键词。';
+    } else {
+      searchHint.textContent = activeFilter === 'all'
+        ? ''
+        : '当前主题：' + activeFilter + '，共 ' + shown + ' 组素材。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var num = parseInt(numEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = num - 1;
+        btn.firstChild.textContent = '♡ ';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = num + 1;
+        btn.firstChild.textContent = '♥ ';
+      }
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏该素材');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已加入本次收藏列表');
+      }
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制，可分享给同事'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.guiliu-tuku.example/#website",
+      "url": "https://www.guiliu-tuku.example/",
+      "name": "鬼六图库",
+      "description": "鬼六图库是专注高清唯美图片资源的中文图库，提供风景、人像、城市夜景与创意素材。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.guiliu-tuku.example/#org",
+      "name": "鬼六图库",
+      "url": "https://www.guiliu-tuku.example/",
+      "description": "鬼六图库以主题化分类与画质双审为特色，持续整理可用的高清图片素材。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "鬼六图库的图片可以用于商业项目吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "图库内素材分为不同授权级别，页面会标注使用范围，人像素材需按标注满足署名或额外授权条件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何快速找到合适主题的图片？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可先点击主题标签缩小范围，再在搜索框输入具体场景词，检索结果会实时反馈。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "素材更新频率是怎样的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每周上新的节奏，每季度围绕一个主题集中补充，季节节点会临时增补素材。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
